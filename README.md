@@ -1,2 +1,2 @@
-# Valentina-Koltcova.github.io
-Сайт визитка HTTP, CSS
+# cv_test
+Сайт-визика на HTML + CSS + JS
